@@ -1,0 +1,18 @@
+# Caches & outputs
+__pycache__/
+*.pyc
+*.cache
+runs/
+quantized/
+
+# Weights — ignore stray weights everywhere, but keep the bundled deployment ones
+*.pt
+*.onnx
+*.om
+!deployment/weights/best.pt
+!deployment/weights/best.onnx
+!deployment/weights/best_int8.om
+
+# Dataset & calibration data — download from OpenDataLab: https://opendatalab.org.cn/Adan-Lab/Arrowhead2025
+datasets/Arrowhead2025/
+*.bin
